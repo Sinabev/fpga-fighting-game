@@ -1,0 +1,98 @@
+Icarus Verilog version 12.0 (stable) ()
+
+PASS: 30 unique ROM files, 32 initializers, 525,300 pixel entries including reused frames; 12 RTL source paths; sprite dimensions and GPIO assignments.
+PASS: 1000 rectangle/pixel-set comparisons, 3 edge cases, 96 damage-rule cases, 65,535 LFSR states and 420,000 raster positions.
+Independent reference checks only; run tests/run_hdl.py for RTL simulation.
+Verilog-2005 top-level compilation PASS
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module EE314VGA declared here: EE314VGA.v:1
+       :   -- module clk_25MHz_generator declared here: clk_25MHz_generator.v:1
+       :   -- module display_number declared here: display_number.v:1
+       :   -- module font_rom declared here: font_rom.v:1
+       :   -- module image_2player declared here: image_2player.v:1
+       :   -- module image_memory declared here: image_memory.v:1
+       :   -- module image_memory_heart_and_shield declared here: image_memory_heart_and_shield.v:1
+       :   -- module image_memory_menu declared here: image_memory_menu.v:1
+       :   -- module menu_system declared here: menu_system.v:1
+       :   -- module random_opponent declared here: random_opponent.v:1
+       :   -- module seven_segment_decoder declared here: seven_segment_decoder.v:1
+       :   -- module vga_timing declared here: vga_timing.v:1
+PASS: combat, movement, timing, hit/miss, shields, win, reset and debug pixels
+tests/tb_combat.sv:88: $finish called at 34040000 (1ps)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module EE314VGA declared here: EE314VGA.v:1
+       :   -- module clk_25MHz_generator declared here: clk_25MHz_generator.v:1
+       :   -- module display_number declared here: display_number.v:1
+       :   -- module font_rom declared here: font_rom.v:1
+       :   -- module image_2player declared here: image_2player.v:1
+       :   -- module image_memory declared here: image_memory.v:1
+       :   -- module image_memory_heart_and_shield declared here: image_memory_heart_and_shield.v:1
+       :   -- module image_memory_menu declared here: image_memory_menu.v:1
+       :   -- module menu_system declared here: menu_system.v:1
+       :   -- module random_opponent declared here: random_opponent.v:1
+       :   -- module seven_segment_decoder declared here: seven_segment_decoder.v:1
+       :   -- module vga_timing declared here: vga_timing.v:1
+PASS: 65,535 unique LFSR states and all six command combinations
+tests/tb_random.sv:27: $finish called at 655720000 (1ps)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module EE314VGA declared here: EE314VGA.v:1
+       :   -- module clk_25MHz_generator declared here: clk_25MHz_generator.v:1
+       :   -- module display_number declared here: display_number.v:1
+       :   -- module font_rom declared here: font_rom.v:1
+       :   -- module image_2player declared here: image_2player.v:1
+       :   -- module image_memory declared here: image_memory.v:1
+       :   -- module image_memory_heart_and_shield declared here: image_memory_heart_and_shield.v:1
+       :   -- module image_memory_menu declared here: image_memory_menu.v:1
+       :   -- module menu_system declared here: menu_system.v:1
+       :   -- module random_opponent declared here: random_opponent.v:1
+       :   -- module seven_segment_decoder declared here: seven_segment_decoder.v:1
+       :   -- module vga_timing declared here: vga_timing.v:1
+PASS: human-controlled match completed through KEY/GPIO (55 attack steps)
+PASS: random-opponent match completed through KEY/LFSR (242 steps, 89 random attack commands, P1/P2 health 1/0)
+tests/tb_rounds.sv:55: $finish called at 107915000 (1ps)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module EE314VGA declared here: EE314VGA.v:1
+       :   -- module clk_25MHz_generator declared here: clk_25MHz_generator.v:1
+       :   -- module display_number declared here: display_number.v:1
+       :   -- module font_rom declared here: font_rom.v:1
+       :   -- module image_2player declared here: image_2player.v:1
+       :   -- module image_memory declared here: image_memory.v:1
+       :   -- module image_memory_heart_and_shield declared here: image_memory_heart_and_shield.v:1
+       :   -- module image_memory_menu declared here: image_memory_menu.v:1
+       :   -- module menu_system declared here: menu_system.v:1
+       :   -- module random_opponent declared here: random_opponent.v:1
+       :   -- module seven_segment_decoder declared here: seven_segment_decoder.v:1
+       :   -- module vga_timing declared here: vga_timing.v:1
+PASS: menu, both control routes, elapsed timer, winner and rematch
+tests/tb_top.sv:52: $finish called at 33995000 (1ps)
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module EE314VGA declared here: EE314VGA.v:1
+       :   -- module clk_25MHz_generator declared here: clk_25MHz_generator.v:1
+       :   -- module display_number declared here: display_number.v:1
+       :   -- module font_rom declared here: font_rom.v:1
+       :   -- module image_2player declared here: image_2player.v:1
+       :   -- module image_memory declared here: image_memory.v:1
+       :   -- module image_memory_heart_and_shield declared here: image_memory_heart_and_shield.v:1
+       :   -- module image_memory_menu declared here: image_memory_menu.v:1
+       :   -- module menu_system declared here: menu_system.v:1
+       :   -- module random_opponent declared here: random_opponent.v:1
+       :   -- module seven_segment_decoder declared here: seven_segment_decoder.v:1
+       :   -- module vga_timing declared here: vga_timing.v:1
+PASS: 420,000 pixels, sync pulse widths and visible area
+tests/tb_vga.sv:19: $finish called at 8400015000 (1ps)
+All RTL simulations completed.
+
+Additional top-level VGA frame test (run separately):
+PASS: top-level frame 0, 420000 raster positions, 307200 exact ROM/background RGB comparisons, 8690 visible non-background pixels
+PASS: top-level frame 1, 420000 raster positions, 306240 exact ROM/background RGB comparisons, 25312 visible non-background pixels
+tests/tb_video_output.sv:81: $finish called at 67200070000 (1ps)
